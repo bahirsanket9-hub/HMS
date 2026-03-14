@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Signup</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="username" placeholder="Username">
+
+<input type="email" name="email" placeholder="Email">
+
+<input type="password" name="password" placeholder="Password">
+
+<input type="password" name="confirm_password" placeholder="Confirm Password">
+
+<select name="role">
+
+<option value="doctor">Doctor</option>
+<option value="patient">Patient</option>
+
+</select>
+
+<button type="submit">Signup</button>
+
+</form>
+
+<a href="/users/login/">Already have account? Login</a>
+
+{% endblock %}
